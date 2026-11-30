@@ -6,15 +6,15 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 21:41:40 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/25 21:43:11 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/11/30 00:53:23 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <unistd.h>
 
-void ft_putstr_fd(char *s, int fd)
+void	ft_putstr_fd(char *s, int fd)
 {
-	int i;
+	int	i;
 
 	i = 0;
 	while (s[i])

@@ -14,21 +14,21 @@
 #include <stdlib.h>
 #include <string.h>
 
-char *ft_strjoin(const char *s1, const char *s2)
+char	*ft_strjoin(const char *s1, const char *s2)
 {
-	char *s3;
-	size_t len1;
-	size_t len2;
-	size_t len3;
-	size_t i;
-	size_t j;
+	char	*s3;
+	size_t	len1;
+	size_t	len2;
+	size_t	len3;
+	size_t	i;
+	size_t	j;
 
 	i = 0;
 	j = 0;
 	len1 = ft_strlen(s1);
 	len2 = ft_strlen(s2);
 	len3 = len1 + len2;
-	if(len3 == 0)
+	if (len3 == 0)
 		return (ft_strdup(""));
 	else if (len1 == 0)
 		return (ft_strdup(s2));
@@ -36,13 +36,13 @@ char *ft_strjoin(const char *s1, const char *s2)
 		return (ft_strdup(s1));
 	s3 = malloc(len3 * sizeof(char) + 1);
 	if (s3 == NULL)
-		return NULL;
-	while(s1[i])
+		return (NULL);
+	while (s1[i])
 	{
 		s3[i] = s1[i];
 		i++;
 	}
-	while(s2[j])
+	while (s2[j])
 	{
 		s3[i] = s2[j];
 		j++;

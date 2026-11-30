@@ -6,13 +6,13 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 15:01:51 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/11 15:30:03 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/11/30 00:58:32 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_toupper(unsigned char c)
+int	ft_toupper(unsigned char c)
 {
-    if(c >= 'a' && c <= 'z')
-        return (c - 32);
-    return (c);
+	if (c >= 'a' && c <= 'z')
+		return (c - 32);
+	return (c);
 }

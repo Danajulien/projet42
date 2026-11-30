@@ -6,10 +6,9 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 18:48:32 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/25 18:53:32 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/11/30 00:54:36 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 
 void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {

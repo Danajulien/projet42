@@ -6,11 +6,11 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 14:58:23 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/11 15:01:07 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/11/30 00:39:43 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_isprint(unsigned char c)
+int	ft_isprint(unsigned char c)
 {
-    return (c >= 32 && c <= 126);
+	return (c >= 32 && c <= 126);
 }

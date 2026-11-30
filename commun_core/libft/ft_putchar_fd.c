@@ -6,13 +6,13 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/25 21:38:50 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/25 21:40:24 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/11/30 00:53:06 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <unistd.h>
 
-void ft_putchar_fd(char c, int fd)
+void	ft_putchar_fd(char c, int fd)
 {
 	write(fd, &c, 1);
 }

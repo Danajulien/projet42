@@ -6,11 +6,11 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 14:54:05 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/11 14:57:55 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/11/30 00:39:22 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_isascii(int c)
+int	ft_isascii(int c)
 {
-    return (c >= 0 && c <= 127);
+	return (c >= 0 && c <= 127);
 }

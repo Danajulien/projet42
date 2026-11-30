@@ -6,11 +6,12 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 14:33:45 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/11 14:41:22 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/11/30 00:39:03 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_isalnum(unsigned char c)
+int	ft_isalnum(unsigned char c)
 {
-    return ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z') || (c >= '0' && c <= '9'));
+	return ((c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z') || (c >= '0'
+			&& c <= '9'));
 }

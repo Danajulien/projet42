@@ -6,16 +6,16 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 22:37:36 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/20 00:41:17 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/11/30 00:57:54 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <string.h>
-#include <stdlib.h>
-#include <stdio.h>
 #include "libft.h"
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 
-int is_set(const char c, const char *s)
+int	is_set(const char c, const char *s)
 {
 	size_t	i;
 
@@ -29,22 +29,17 @@ int is_set(const char c, const char *s)
 	return (0);
 }
 
-char *ft_strtrim(char const *s1, char const *set)
+char	*ft_strtrim(char const *s1, char const *set)
 {
 	size_t	i;
 	size_t	start;
 	size_t	last;
 	size_t	alloc_len;
 	char	*s2;
-	int have_to_set;
-	/*
-    Je dois reussir a recuperer la taille de la partie du milieu
-	pour ca je dois recuperer l index du premier char apres un ensemble de set, jusqu a lensemble de set final
-	pour ca je dois parcourir la string tant que je trouve des char de set a la suite
-    des que je trouve un char qui n est pas un set, je stock le start
-    */
+	int		have_to_set;
+
 	if (s1 == NULL || set == NULL)
-		return NULL;
+		return (NULL);
 	i = 0;
 	have_to_set = 1;
 	while (is_set(s1[i], set))
@@ -55,7 +50,6 @@ char *ft_strtrim(char const *s1, char const *set)
 	last = i;
 	while (s1[i++])
 	{
-		//"abcdba", "abc"
 		while (!is_set(s1[i], set) && s1[i])
 		{
 			i++;
@@ -71,4 +65,3 @@ char *ft_strtrim(char const *s1, char const *set)
 		return (NULL);
 	return (s2);
 }
-

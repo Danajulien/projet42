@@ -6,11 +6,11 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 12:45:08 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/11 14:41:16 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/11/30 00:39:00 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_isalpha(unsigned char c)
+int	ft_isalpha(unsigned char c)
 {
-    return ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z'));
+	return ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z'));
 }

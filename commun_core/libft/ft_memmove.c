@@ -6,11 +6,25 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 17:25:47 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/30 00:52:45 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/12/01 15:34:04 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <string.h>
+
+static int	need_reverse(size_t n, const unsigned char *src, unsigned char *dst)
+{
+	size_t	i;
+
+	i = 0;
+	while (i < n)
+	{
+		if (dst == src + i)
+			return (1);
+		i++;
+	}
+	return (0);
+}
 
 void	*ft_memmove(void *dst, const void *src, size_t n)
 {
@@ -25,13 +39,7 @@ void	*ft_memmove(void *dst, const void *src, size_t n)
 	reverse_copy = 0;
 	if (n == 0)
 		return (dst);
-	while (i < n)
-	{
-		if (bytes_dst == bytes_src + i)
-			reverse_copy = 1;
-		i++;
-	}
-	i = 0;
+	reverse_copy = need_reverse(n, bytes_src, bytes_dst);
 	while (i < n)
 	{
 		if (reverse_copy == 1)

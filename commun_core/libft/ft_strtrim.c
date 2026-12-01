@@ -6,7 +6,7 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 22:37:36 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/30 00:57:54 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/12/01 17:27:53 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,8 +34,6 @@ char	*ft_strtrim(char const *s1, char const *set)
 	size_t	i;
 	size_t	start;
 	size_t	last;
-	size_t	alloc_len;
-	char	*s2;
 	int		have_to_set;
 
 	if (s1 == NULL || set == NULL)
@@ -43,9 +41,7 @@ char	*ft_strtrim(char const *s1, char const *set)
 	i = 0;
 	have_to_set = 1;
 	while (is_set(s1[i], set))
-	{
 		i++;
-	}
 	start = i;
 	last = i;
 	while (s1[i++])
@@ -59,9 +55,5 @@ char	*ft_strtrim(char const *s1, char const *set)
 			last = i;
 		have_to_set = 0;
 	}
-	alloc_len = last - start;
-	s2 = ft_substr(s1, start, alloc_len);
-	if (s2 == NULL)
-		return (NULL);
-	return (s2);
+	return (ft_substr(s1, start, last - start));
 }

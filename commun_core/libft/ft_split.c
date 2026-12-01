@@ -6,7 +6,7 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/24 14:13:44 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/30 00:53:55 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/12/01 18:52:45 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -90,6 +90,11 @@ char	**ft_split(const char *s, const char sep)
 			j++;
 		word_array[i] = ft_substr(s, (unsigned int)j, ft_len_to_sep(s + j,
 					sep));
+		if (word_array[i] == NULL)
+		{
+			ft_free(word_array);
+			return (NULL);
+		}
 		while (s[j] != sep && s[j])
 			j++;
 		i++;

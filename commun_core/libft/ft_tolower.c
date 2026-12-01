@@ -6,11 +6,11 @@
 /*   By: jlodenot <jlodenot@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 15:26:40 by jlodenot          #+#    #+#             */
-/*   Updated: 2026/11/30 00:58:28 by jlodenot         ###   ########.fr       */
+/*   Updated: 2026/12/01 18:10:01 by jlodenot         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_tolower(unsigned char c)
+int	ft_tolower(int c)
 {
 	if (c >= 'A' && c <= 'Z')
 		return (c + 32);
